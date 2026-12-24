@@ -1,0 +1,16 @@
+Id,Plan,Type,Category,Priority,Status,Asset,Owner,OpenedDisplay,SolvedDisplay,Mode,Source,VerifiedFault,Outcome
+1,Q01,Incident,Outage,P1,Processing,041,E044,2026-12-22 06:39:46,,Scenario,H1,0,Infrastructure assigned pending acceptance
+2,Q02,Request,Software,P4,Processing,007,E044,2026-12-22 06:40:11,,Scenario,PDF-request,0,Confirm endpoint after handover
+3,Q05,Incident,Software,P4,Solved,Lab-03,E044,2026-12-23 05:32:58,2026-12-23 05:33:28,Guided,PC-30D-F,1,Repaired test shortcut and checked Calculator
+4,Q18,Request,Assets,P4,Solved,007,E044,2026-12-23 05:42:24,2026-12-23 05:42:41,Inventory,ASSET-04,0,Checked Finance assignment and prior Sales request
+5,Q21,Incident,Network,P3,Solved,007,E044,2026-12-23 05:43:19,2026-12-23 05:43:28,Historical,P01-INC-004,0,Restored DNS selection and verified named connectivity
+6,Q22,Incident,Network,P3,Solved,007,E044,2026-12-23 05:43:49,2026-12-23 05:43:57,Historical,P01-INC-005,0,Restored automatic addressing and file access
+7,Q23,Incident,Access,P4,Solved,007,E044,2026-12-23 05:44:14,2026-12-23 05:44:23,Historical,P01-INC-007,0,Restored drive after policy refresh and checked fresh sign-in
+8,Q13,Incident,Storage,P3,Solved,Lab-03,E044,2026-12-23 05:49:36,2026-12-23 05:49:48,Guided,B1-Q13,1,Verified retry by hash and system drive control then detached VHD
+9,Q06,Incident,Print,P3,Solved,Lab-03,E044,2026-12-24 01:14:11,2026-12-24 01:14:27,Guided,B1-Q06,1,Restored both queues after spooler outage and verified PDF in Edge and Calculator control
+10,Q07,Incident,Print,P4,Solved,Lab-03,E044,2026-12-24 01:14:51,2026-12-24 01:15:06,Guided,B1-Q07,1,Resumed one paused queue after verifying a held job and working control then confirmed both queues empty
+11,Q08,Incident,Update,P4,Solved,Lab-03,E044,2026-12-24 01:22:14,2026-12-24 02:45:24,Guided,B1-Q08,1,Repeated online scan succeeded over temporary NAT after isolated network failure
+12,Q09,Incident,Drivers,P4,Solved,Lab-03,E044,2026-12-24 03:00:51,2026-12-24 03:04:44,Guided,B1-Q09,1,Re-enabled secondary PnP device and verified baseline link state and primary help desk connectivity
+13,Q10,Incident,Performance,P4,Solved,Lab-03,E044,2026-12-24 03:31:10,2026-12-24 03:31:27,Guided,B1-Q10,1,Only the required reminder appeared on repeat sign-in after moving the extra document to the desktop
+14,Q11,Incident,Services,P4,Solved,Lab-03,E044,2026-12-24 03:40:48,2026-12-24 03:44:06,Guided,B1-Q11,1,Restored the document to the indexed desktop and confirmed both paths in SystemIndex
+15,Q12,Incident,Desktop,P4,Processing,Lab-03,E044,2026-12-24 03:49:52,,Guided,B1-Q12,0,Edge restored for HTML after a per-user preference change pending TXT control verification
