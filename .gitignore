@@ -28,6 +28,12 @@ Thumbs.db
 .DS_Store
 
 # Local working material and exports
+*.pkt
+*.pka
+*.pkz
+*.cfg
+*.drawio
+/04-network-design/**/configs/
 Private/
 Lab/
 ATLAS-planning/
@@ -37,6 +43,7 @@ personal-notes/
 archive/
 exports/
 recordings/
+video/
 screenshots-raw/
 .vscode/
 .idea/
@@ -62,3 +69,5 @@ screenshots-raw/
 !01-active-directory/evidence/P01-53-gpo-fault.jpg
 !01-active-directory/evidence/P01-54-gpo-retest.jpg
 !03-service-desk/evidence/Q11-06-index-restored.jpg
+!04-network-design/topologies/physical-review.png
+!04-network-design/topologies/logical-review.png

@@ -14,6 +14,8 @@ try {
 
     # Review the pixels and metadata before approving a new image or changing a digest.
     $images = @{
+        '04-network-design/topologies/logical-review.png' = 'F769394A0D9AAF9399B6D51C009CD3F900A8F8D835205DC7E565D51FFACF56FC'
+        '04-network-design/topologies/physical-review.png' = '42A24C4072A795E26D23C7B765E03FE46A81E27294243EB080C2B67575D5DBFC'
         '01-active-directory/evidence/P01-51-gpo-e017-baseline.jpg' = '94141A83DA3FE7836532AE4559300F7AC8A3B1006A758F7F35C7F51D0D01E1D5'
         '01-active-directory/evidence/P01-53-gpo-fault.jpg' = '2F07BF160194D49C8F5D298C5BFBFFE9B4794029EADBF93EB5B312C40B77CC69'
         '01-active-directory/evidence/P01-54-gpo-retest.jpg' = 'A8FCDB51C817A830A02E8943830463F5C358E38669CE9DFE2F78D6B4E24B1B78'
