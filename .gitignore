@@ -71,3 +71,22 @@ screenshots-raw/
 !03-service-desk/evidence/Q11-06-index-restored.jpg
 !04-network-design/topologies/physical-review.png
 !04-network-design/topologies/logical-review.png
+
+# Project 06: restrict publication to named reviewed sources.
+/06-network-operations/**/*
+!/06-network-operations/**/
+!/06-network-operations/README.md
+!/06-network-operations/REQUIREMENTS.md
+!/06-network-operations/operations.md
+!/06-network-operations/tests/verification.md
+!/06-network-operations/tests/utility.md
+!/06-network-operations/scripts/Get-NocHealth.ps1
+!/06-network-operations/scripts/Test-NocHealth.ps1
+
+!/06-network-operations/evidence/dashboard.jpg
+
+!/06-network-operations/incidents/INC06-001-dns.md
+!/06-network-operations/incidents/INC06-002-snmp.md
+!/06-network-operations/incidents/INC06-003-device.md
+
+!/06-network-operations/runbooks/monitoring-recovery.md

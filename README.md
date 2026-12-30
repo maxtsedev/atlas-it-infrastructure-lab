@@ -15,7 +15,7 @@ ATLAS Group is a fictional organisation with 50 employees across Sydney and Melb
 | [03 · Service desk](03-service-desk/README.md) | In progress | [15 tickets](03-service-desk/evidence/tickets-reviewed.csv), 12 solved, three assigned, zero closed. Eight guided faults verified. |
 | [04 · Network design](04-network-design/README.md) | Simulator demonstration baseline; independent assessment pending | Endpoint failover, routed services, wireless isolation, three guided incidents, seven paired configuration exports and B1 replacement recovery verified; reviewed topology views. |
 | [05 · Firewall and VPN](05-firewall-vpn/README.md) | Planned | Compare permitted and denied paths before and after rollback. |
-| [06 · Network operations](06-network-operations/README.md) | Planned | Distinguish service downtime from a monitoring failure. |
+| [06 · Network operations](06-network-operations/README.md) | Assisted implementation verified | Seven alarm cycles, three linked GLPI incidents, packet analysis, automation and scoped configuration recovery passed. Independent L3 and recorded demonstration pending. |
 | [07 · Integrated infrastructure](07-atlas/README.md) | Planned | Trace an incident through recovery and handover. |
 
 ## Lab technologies
