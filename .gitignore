@@ -72,6 +72,28 @@ screenshots-raw/
 !04-network-design/topologies/physical-review.png
 !04-network-design/topologies/logical-review.png
 
+# Project 05 publishes reviewed Markdown only.
+/05-firewall-vpn/**/*
+!/05-firewall-vpn/**/
+!/05-firewall-vpn/architecture/administration.md
+!/05-firewall-vpn/architecture/design.md
+!/05-firewall-vpn/DEMO.md
+!/05-firewall-vpn/evidence/setup.md
+!/05-firewall-vpn/incidents/FW04-guided-s1.md
+!/05-firewall-vpn/incidents/installer-reboot.md
+!/05-firewall-vpn/incidents/management-certificate.md
+!/05-firewall-vpn/README.md
+!/05-firewall-vpn/REQUIREMENTS.md
+!/05-firewall-vpn/runbooks/FW05-change-recovery.md
+!/05-firewall-vpn/runbooks/FW05-recovery-results.md
+!/05-firewall-vpn/runbooks/management.md
+!/05-firewall-vpn/tests/verification.md
+/05-firewall-vpn/**/raw-evidence/
+/05-firewall-vpn/**/backups/
+/05-firewall-vpn/**/credentials*
+/05-firewall-vpn/**/secrets*
+/05-firewall-vpn/**/profiles/
+
 # Project 06: restrict publication to named reviewed sources.
 /06-network-operations/**/*
 !/06-network-operations/**/

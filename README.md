@@ -14,7 +14,7 @@ ATLAS Group is a fictional organisation with 50 employees across Sydney and Melb
 | [02 · Microsoft 365](02-microsoft-365/README.md) | Core lab complete | [25 records](02-microsoft-365/tests/verification.md) covering 20 passes, two designs, two partial tests and one guided diagnosis. |
 | [03 · Service desk](03-service-desk/README.md) | In progress | [15 tickets](03-service-desk/evidence/tickets-reviewed.csv), 12 solved, three assigned, zero closed. Eight guided faults verified. |
 | [04 · Network design](04-network-design/README.md) | Simulator demonstration baseline; independent assessment pending | Endpoint failover, routed services, wireless isolation, three guided incidents, seven paired configuration exports and B1 replacement recovery verified; reviewed topology views. |
-| [05 · Firewall and VPN](05-firewall-vpn/README.md) | Planned | Compare permitted and denied paths before and after rollback. |
+| [05 · Firewall and VPN](05-firewall-vpn/README.md) | Live lab verified with AI assistance | [Ten zone checks, three translations and VPN recovery](05-firewall-vpn/runbooks/FW05-recovery-results.md). Independent diagnosis and recording pending. |
 | [06 · Network operations](06-network-operations/README.md) | Assisted implementation verified | Seven alarm cycles, three linked GLPI incidents, packet analysis, automation and scoped configuration recovery passed. Independent L3 and recorded demonstration pending. |
 | [07 · Integrated infrastructure](07-atlas/README.md) | Planned | Trace an incident through recovery and handover. |
 
@@ -25,6 +25,7 @@ ATLAS Group is a fictional organisation with 50 employees across Sydney and Melb
 | Directory and access | VMware Workstation, Windows Server 2025, AD DS, DNS, DHCP, Group Policy, SMB and NTFS |
 | Cloud and endpoint management | Microsoft 365 Business Premium, Entra ID, Exchange Online, Teams, SharePoint, OneDrive and Intune |
 | Support operations | Windows 11, GLPI, Ubuntu Server, Docker, MySQL and PowerShell |
+| Network security | OPNsense, OpenVPN, PF, isolated VMware LAN segments and host-only SSH |
 
 ## Three checks to inspect
 
